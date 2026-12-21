@@ -1,1 +1,1 @@
-# Dartmouth-COSC-50-Software-Design-and-Implementation-
+# Dartmouth-COSC-50-Software-Design-and-Implementation

@@ -3,3 +3,5 @@ Techniques for building large, reliable, maintainable, and understandable softwa
 
 ### Instructor
 David F. Kotz
+
+#### Note: Lab 4 was a team project. I was the primary author for Grid, Player, and ValidateMap.
